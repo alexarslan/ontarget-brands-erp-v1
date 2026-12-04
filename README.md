@@ -153,4 +153,4 @@ NEXT_PUBLIC_BASE_URL="http://localhost:3030"
 
 ## Status
 
-Active development continues in a private repository; this public repo tracks the platform's core. Built and maintained by [Mohamed Hafez](https://beingmohamedhafez.com) — [GitHub](https://github.com/mhafez1978) · [LinkedIn](https://www.linkedin.com/in/mnhafez1978/).
+Active development continues in a private repository; this public repo tracks the platform's core. Built and maintained by [Mohamed Hafez](https://beingmohamedhafez.com) — [GitHub](https://github.com/alexarslan) · [LinkedIn](https://www.linkedin.com/in/mnhafez1978/).
